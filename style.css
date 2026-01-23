@@ -3,7 +3,7 @@
 }
 
 /*---- shared styles -----*/
-.common-button{
+.common-button {
     color: #FFFFFF;
     font-size: 18px;
     font-weight: 700;
@@ -14,9 +14,9 @@
 }
 
 .common-button:hover {
-   color: #00000073;
-   background-color: #FFFFFF;
-   border: 0.6px solid rgba(0, 0, 0, 0.363);
+    color: #00000073;
+    background-color: #FFFFFF;
+    border: 0.6px solid rgba(0, 0, 0, 0.363);
 }
 
 /*------ header section related styles ----*/
@@ -30,7 +30,7 @@
     /* background-color: aqua; */
 }
 
-.header-logo{
+.header-logo {
     color: #000000;
 }
 
@@ -40,7 +40,7 @@
     list-style-type: none;
 }
 
-.header-nav li{
+.header-nav li {
     display: flex;
     align-items: center;
 }
@@ -51,13 +51,13 @@
     font-size: 18px;
 }
 
-.header-nav li i{
+.header-nav li i {
     font-size: 10px;
 }
 
 
 /*---- hero section related styles ----*/
-.hero-container{
+.hero-container {
     background-image: url('images/banner.png');
     background-repeat: no-repeat;
     background-size: cover;
@@ -70,31 +70,31 @@
     text-align: center;
 }
 
-.hero-txt{
+.hero-txt {
     max-width: 700px;
     margin: 0 auto;
 }
 
-.hero-btn{
+.hero-btn {
     display: flex;
     justify-content: center;
     gap: 24px;
 }
 
-.hero-txt h1{
+.hero-txt h1 {
     color: #FFFFFF;
     font-size: 72px;
     font-weight: bold;
 }
 
-.hero-txt p{
+.hero-txt p {
     color: #FFFFFF;
     font-size: 16px;
     font-weight: 700;
     color: #E7E7E7;
 }
 
-.hero-search-btn{
+.hero-search-btn {
     background-color: #FFFFFF;
     color: #A0A0A0;
     font-size: 16px;
@@ -105,11 +105,64 @@
 }
 
 
+/*---- practice related styles --------*/
+.practice-container{
+    max-width: 90vw;
+    margin: 0 auto;
+}
+.practice-heading{
+    text-align: center;
+}
+
+.practice-card{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.common-practice-card{
+    border: 1px solid black;
+    text-align: center;
+    padding: 60px 40px;
+}
+
+.common-practice-card h4{
+    font-size: 32px;
+    font-weight: bold;
+    color: #414040;
+}
+
+.common-practice-card p{
+    font-size: 16px;
+    color: #707070;
+}
+
+.common-practice-card i{
+    background-color: #E68C5A;
+    color: #FFFFFF;
+    padding: 17px 15px;
+    border-radius: 50%;
+}
 
 
+/*------------- Responsive related styles ----------*/
+@media screen and (max-width: 576px) {
+    .header-container {
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
+    }
 
+    .header-nav ul {
+        gap: 20px;
+        justify-content: center;
+    }
 
+    .header-nav li a {
+        font-size: 12px;
+    }
 
-
-
-
+    .hero-txt {
+        max-width: 400px;
+    }
+}
