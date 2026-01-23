@@ -1,2 +1,115 @@
+.eb-garamond {
+    font-family: "EB Garamond", serif;
+}
+
+/*---- shared styles -----*/
+.common-button{
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 12px 20px;
+    border-style: none;
+    background-color: #B68C5A;
+    border-radius: 8px;
+}
+
+.common-button:hover {
+   color: #00000073;
+   background-color: #FFFFFF;
+   border: 0.6px solid rgba(0, 0, 0, 0.363);
+}
+
+/*------ header section related styles ----*/
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 90vw;
+    margin: 0 auto;
+    margin-top: 60px;
+    /* background-color: aqua; */
+}
+
+.header-logo{
+    color: #000000;
+}
+
+.header-nav ul {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+}
+
+.header-nav li{
+    display: flex;
+    align-items: center;
+}
+
+.header-nav li a {
+    text-decoration: none;
+    color: #00000096;
+    font-size: 18px;
+}
+
+.header-nav li i{
+    font-size: 10px;
+}
+
+
+/*---- hero section related styles ----*/
+.hero-container{
+    background-image: url('images/banner.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    max-width: 90vw;
+    margin: 50px auto 120px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    text-align: center;
+}
+
+.hero-txt{
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.hero-btn{
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.hero-txt h1{
+    color: #FFFFFF;
+    font-size: 72px;
+    font-weight: bold;
+}
+
+.hero-txt p{
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    color: #E7E7E7;
+}
+
+.hero-search-btn{
+    background-color: #FFFFFF;
+    color: #A0A0A0;
+    font-size: 16px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border-style: none;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
 
 
