@@ -498,8 +498,7 @@
 }
 
 
-
-/*------- For min-width:577px and max-width:992px device -------------*/
+/*------- For (min-width:577px) and (max-width:992px) device -------------*/
 @media screen and (min-width: 577px) and (max-width: 992px) {
     .header-container {
         flex-direction: column;
