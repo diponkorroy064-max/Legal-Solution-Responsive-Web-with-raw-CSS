@@ -434,12 +434,13 @@
     }
 
     .header-nav ul {
+        flex-direction: column;
         gap: 20px;
         justify-content: center;
     }
 
     .header-nav li a {
-        font-size: 12px;
+        font-size: 14px;
     }
 
     .hero-txt {
@@ -448,7 +449,11 @@
 
     .practice-card {
         grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
 
+    .common-practice-card {
+        border-radius: 8px;
     }
 
     .asked-container-content {
@@ -475,20 +480,51 @@
 
     .contact-input input {
         text-align: center;
-        padding: 23px 116px;
+        padding: 23px 106px;
     }
 
     .contact-input textarea {
         text-align: center;
-        padding: 23px 122px;
+        padding: 23px 112px;
     }
 
     .contact-input button {
-        padding: 21px 136px;
+        padding: 21px 126px;
     }
 
     .footer-container {
         flex-direction: column;
     }
+}
 
+
+
+/*------- For min-width:577px and max-width:992px device -------------*/
+@media screen and (min-width: 577px) and (max-width: 992px) {
+    .header-container {
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
     }
+
+    .practice-card {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .asked-container-content {
+        flex-direction: column;
+    }
+
+    .asked-container-img img {
+        max-width: 100%;
+    }
+
+    .contact-container-content {
+        flex-direction: column;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+}
