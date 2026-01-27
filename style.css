@@ -2,6 +2,12 @@
     font-family: "EB Garamond", serif;
 }
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 /*---- shared styles -----*/
 .common-button {
     color: #FFFFFF;
@@ -85,6 +91,7 @@
     color: #FFFFFF;
     font-size: 72px;
     font-weight: bold;
+    padding-bottom: 24px;
 }
 
 .hero-txt p {
@@ -92,6 +99,7 @@
     font-size: 16px;
     font-weight: 700;
     color: #E7E7E7;
+    padding-bottom: 32px;
 }
 
 .hero-search-btn {
@@ -106,44 +114,164 @@
 
 
 /*---- practice related styles --------*/
-.practice-container{
+.practice-container {
     max-width: 90vw;
     margin: 0 auto;
-}
-.practice-heading{
-    text-align: center;
+    margin-bottom: 120px;
 }
 
-.practice-card{
+.practice-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.practice-heading h3 {
+    padding-bottom: 24px;
+    font-size: 40px;
+    font-weight: bold;
+    color: #414040;
+}
+
+.practice-heading p {
+    font-size: 16px;
+    color: #707070;
+}
+
+.practice-card {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
 }
 
-.common-practice-card{
+.common-practice-card {
     border: 1px solid black;
     text-align: center;
     padding: 60px 40px;
 }
 
-.common-practice-card h4{
+.common-practice-card h4 {
     font-size: 32px;
+    font-weight: bold;
+    color: #414040;
+    padding-bottom: 24px;
+}
+
+.common-practice-card p {
+    font-size: 16px;
+    color: #707070;
+    padding-bottom: 32px;
+}
+
+.common-practice-card i {
+    background-color: #E68C5A;
+    color: #FFFFFF;
+    padding: 15px 22px;
+    border-radius: 50%;
+}
+
+
+/*-------- what section related styles -------*/
+.what-container {
+    max-width: 90vw;
+    margin: 0 auto 120px;
+}
+
+.what-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.what-heading h3 {
+    padding-bottom: 24px;
+    font-size: 40px;
     font-weight: bold;
     color: #414040;
 }
 
-.common-practice-card p{
+.what-heading p {
     font-size: 16px;
     color: #707070;
 }
 
-.common-practice-card i{
-    background-color: #E68C5A;
-    color: #FFFFFF;
-    padding: 17px 15px;
-    border-radius: 50%;
+.what-container-content {
+    background-image: url("images/banner.png");
+    background-position: center;
+    background-size: cover;
+    border-radius: 15px;
+    text-align: center;
+    padding: 90px 130px;
 }
 
+.what-container-content h4 {
+    color: #FFFFFF;
+}
+
+.what-container-content h6 {
+    color: #ffffff76;
+}
+
+.what-container-content p {
+    line-height: 30px;
+    color: #ffffff94;
+}
+
+/*--------- asked section related styles -----------*/
+.asked-container {
+    max-width: 90vw;
+    margin: 0 auto;
+    /* background-color: aqua; */
+}
+
+.asked-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.asked-heading h3 {
+    padding-bottom: 24px;
+    font-size: 40px;
+    font-weight: bold;
+    color: #414040;
+}
+
+.asked-heading p {
+    font-size: 16px;
+    color: #707070;
+}
+
+.asked-container-content {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.common-asked-txt {
+    background-color: #F3F3F3;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    padding: 32px;
+}
+
+.common-asked-txt h5 {
+    font-size: 24px;
+    color: #414040;
+    font-weight: bold;
+    padding-bottom: 16px;
+}
+
+.common-asked-txt p {
+    font-size: 16px;
+    color: #707070;
+    /* padding-bottom: 40px; */
+}
+
+
+.hide{
+    display: none !important;
+}
 
 /*------------- Responsive related styles ----------*/
 @media screen and (max-width: 576px) {
@@ -164,5 +292,18 @@
 
     .hero-txt {
         max-width: 400px;
+    }
+
+    .practice-card {
+        grid-template-columns: repeat(1, 1fr);
+
+    }
+
+    .asked-container-content {
+        flex-direction: column;
+    }
+
+    .asked-container-img img{
+        max-width: 100%;
     }
 }
